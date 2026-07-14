@@ -1,0 +1,112 @@
+html,
+body {
+    height: 100%;
+}
+
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+}
+
+
+/* Kotak login */
+.form-signin {
+    width: 100%;
+    max-width: 330px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Logo */
+.form-signin img {
+    display: block;
+    margin: 0 auto 20px;
+}
+
+
+/* Judul */
+.form-signin h1 {
+    text-align: center;
+}
+
+
+/* Input */
+.form-signin .form-floating:focus-within {
+    z-index: 2;
+}
+
+
+.form-signin input[type="email"] {
+    margin-bottom: -1px;
+    border-radius: 8px 8px 0 0;
+}
+
+
+.form-signin input[type="password"] {
+    margin-bottom: 10px;
+    border-radius: 0 0 8px 8px;
+}
+
+
+.form-signin input {
+    height: 50px;
+}
+
+
+/* Remember me */
+.form-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+
+.form-check-input {
+    width: 15px;
+    height: 15px;
+    margin-top: 0;
+}
+
+
+.form-check-label {
+    font-size: 14px;
+}
+
+
+/* Tombol */
+.btn-primary {
+    border-radius: 8px;
+    height: 45px;
+}
+
+
+/* Tulisan bawah */
+.text-body-secondary {
+    text-align: center;
+    font-size: 14px;
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding-left: 0;
+}
+
+.form-check-input {
+    width: 12px !important;
+    height: 12px !important;
+    margin: 0 !important;
+}
+
+.form-check-label {
+    font-size: 13px;
+}
